@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>Moon Research</title>
+<link>https://moon.holdings/research/</link>
+<description>Public research notes from Moon Holdings for Reddit</description>
+<language>en</language>
+<item>
+<title>ETH and SOL matched BTC on 99.7% of observations during sharp 15-minute moves. What happened after the close?</title>
+<link>https://moon.holdings/guides/bitcoin-ethereum-solana-lead-lag-study/?utm_source=reddit&amp;utm_medium=social&amp;utm_campaign=moon_research_20261221</link>
+<guid isPermaLink="false">https://moon.holdings/guides/bitcoin-ethereum-solana-lead-lag-study/</guid>
+<pubDate>Wed, 23 Dec 2026 11:59:57 GMT</pubDate>
+<description>I work on Moon Holdings. We wanted to know how much of the move was still ahead of someone who waited for a BTC candle to close.
+
+We took Binance perpetuals from January through November 2026, grouped one-minute bars into UTC quarter-hours, and selected BTC moves of at least 0.5% from open to close. We skipped the next three candles after a trigger, reset each month and required an hour of follow-up. That left 954 events, with one ETH and one SOL observation per event.
+
+1,902 of 1,908 observations matched BTC on that candle. Reset the starting price to each asset’s close, keep the original BTC direction, and the count drops to 840 (44.0%) after 15 minutes and 912 (47.8%) after an hour. Unchanged prices counted as no match.
+
+These are paired observations, not independent trades. This doesn’t tell us who moved first or whether a reversal strategy would pay after fees.
+
+Which comparison would you find more useful next: matching ordinary candles by volatility or splitting events by trading session?
+
+Data and method: https://moon.holdings/guides/bitcoin-ethereum-solana-lead-lag-study/?utm_source=reddit&amp;utm_medium=social&amp;utm_campaign=moon_research_20261221</description>
+</item>
+</channel></rss>

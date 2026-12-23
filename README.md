@@ -6,6 +6,12 @@ Moon Holdings Pro is a desktop workspace for crypto charts, alerts, signal repla
 
 ![Moon Holdings Pro market radar](https://moon.holdings/static/moon-site/assets/pro-tour-radar-en-v2.webp)
 
+## Moon Research · 市场研究
+
+[Research notes · 双语复算笔记](./research/) · [Studies and datasets · 研究与数据](https://moon.holdings/research/?utm_source=github&utm_medium=referral)
+
+Each dated note includes the sample, its limits, a replication example and links to the data. Dates refer to the Monday of the issue week.
+
 ## Try a review without connecting an exchange account
 
 1. Pick a single venue and BTC/USDT perpetual. Record its interval and timezone.
