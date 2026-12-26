@@ -1,4 +1,6 @@
-# Moon Holdings Pro · Chart and signal review
+# Moon Holdings · Crypto charts, alerts and backtesting
+
+[Moon Holdings](https://moon.holdings/) builds **Moon Holdings Pro** for Mac and Windows and publishes reproducible market studies through **Moon Research**. [About the project](https://moon.holdings/about/) · [X](https://x.com/useMoonAgent) · [Product Hunt](https://www.producthunt.com/products/moon-holdings-pro)
 
 [Desktop download](https://moon.holdings/download/) · [Free and Pro](https://moon.holdings/subscription/) · [Release notes](https://moon.holdings/releases/) · [中文指南](https://moon.holdings/guides/?lang=zh-Hans)
 
@@ -11,6 +13,10 @@ Moon Holdings Pro is a desktop workspace for crypto charts, alerts, signal repla
 [Research notes · 双语复算笔记](./research/) · [Studies and datasets · 研究与数据](https://moon.holdings/research/?utm_source=github&utm_medium=referral)
 
 Each dated note includes the sample, its limits, a replication example and links to the data. Dates refer to the Monday of the issue week.
+
+**Breakout distance · 突破幅度** — A larger close outside a range separated volatility more clearly than direction in 5,159 historical observations. [Read the study](https://moon.holdings/guides/crypto-breakout-distance-study/) · [中文原文](https://moon.holdings/guides/crypto-breakout-distance-study/?lang=zh-Hans) · [Recalculate with Node.js](./research/breakout-distance.mjs)
+
+[Subscribe via RSS](https://moon.holdings/research/feed.xml) · [中文研究订阅](https://moon.holdings/research/zh-Hans.xml)
 
 ## Try a review without connecting an exchange account
 
